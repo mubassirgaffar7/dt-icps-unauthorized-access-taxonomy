@@ -1,0 +1,8 @@
+=== MITIGATED MODBUS/TCP RUN (Pre-Shared Token Preamble Wrapper) ===
+ATTACKER: Connected without token preamble and sent raw 0x05 Write Single Coil...
+ATTACKER: Server closed connection (bytes received=0). COIL[0] remains False.
+CONTROL_CLIENT: Supplying valid pre-shared token preamble + 0x05 Write Single Coil(0, True)...
+CONTROL_CLIENT: Authenticated write succeeded (bytes=12). Final COIL[0] = True.
+SERVER: Rejected unauthenticated client (missing/invalid token preamble). Connection closed.
+SERVER: Client authenticated via valid pre-shared token preamble.
+SERVER: Executed 0x05 Write Single Coil addr=0 -> COIL[0]=True

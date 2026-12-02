@@ -1,0 +1,7 @@
+=== UNMITIGATED MODBUS/TCP RUN (Cause #9) ===
+SERVER: Native Modbus/TCP has no authentication field. Any reachable client may issue commands.
+ATTACKER: Connected over raw TCP with no credentials or handshake.
+ATTACKER: 0x01 Read Coils -> COIL[0] = False (reconnaissance succeeded, zero auth)
+ATTACKER: 0x05 Write Single Coil(0, True) -> ACCEPTED! Final COIL[0] = True
+SERVER: Executed 0x01 Read Coils addr=0 -> COIL[0]=False
+SERVER: Executed 0x05 Write Single Coil addr=0 -> COIL[0]=True

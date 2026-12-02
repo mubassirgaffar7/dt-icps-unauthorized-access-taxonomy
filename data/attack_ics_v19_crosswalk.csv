@@ -1,0 +1,23 @@
+Cause_ID,Cause,ATT&CK_ICS_v19_Tactic,Technique_ID_Name,Confidence
+1,No authentication / anonymous access,Initial Access,T0883 Internet Accessible Device,Direct
+2,Default/hardcoded credentials,Lateral Movement,T1694.001 Default Credentials,Direct
+3,Physical tampering / node capture,None,No ICS technique,Non-mappable
+4,Unencrypted channels (eavesdropping/MITM),Collection,T0830 Adversary-in-the-Middle,Direct
+5,Absent IT-OT segmentation,Lateral Movement,T0866 Exploitation of Remote Services,Analogous
+6,Direct internet exposure,Initial Access,T0883 Internet Accessible Device,Direct
+7,Weak or reused passwords,Lateral Movement / Initial Access,T0859 Valid Accounts,Direct
+8,Identity spoofing of field devices,Inhibit Response Function,T1692.002 Reporting Message,Analogous
+9,Protocols lacking native authentication,Impair Process Control,T1692.001 Command Message,Direct
+10,Social engineering / phishing,Initial Access,T0865 Spearphishing Attachment,Direct
+11,IoT/IIoT resource constraints,None,N/A,Non-mappable
+12,SQL injection into DT database,Initial Access,T0819 Exploit Public-Facing Application,Analogous
+13,Unauthorized replication of storage/VRs,Collection,T0811 Data from Information Repositories,Analogous
+14,Insider misuse of legitimate access,Lateral Movement / Initial Access,T0859 Valid Accounts,Analogous
+15,Absence of standardized DT security frameworks,None,N/A,Non-mappable
+16,Misconfigured broker/topic ACLs,Impair Process Control,T1692.001 Command Message,Analogous
+17,Poor key/certificate lifecycle management,Lateral Movement,T1694 Insecure Credentials,Analogous
+18,Privilege escalation via hypervisor memory,Privilege Escalation,T0890 Exploitation for Privilege Escalation,Direct
+19,DT blueprint exposure,Impact,T0882 Theft of Operational Information,Analogous
+20,UI design vulnerabilities,Initial Access,T0819 Exploit Public-Facing Application,Analogous
+21,Skills gap / low security awareness,None,N/A,Non-mappable
+22,Insecure integration with legacy systems,Lateral Movement,T0866 Exploitation of Remote Services,Analogous

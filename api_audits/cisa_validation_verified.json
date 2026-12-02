@@ -1,0 +1,444 @@
+{
+  "run_timestamp_utc": "2026-11-30T03:26:11.052867+00:00",
+  "existing_cases": [
+    {
+      "advisory_id": "ICSA-26-244-01",
+      "title": "Rockwell Automation RSLinx Classic",
+      "initial_release_date": "2026-09-01T06:00:00.000000Z",
+      "current_release_date": "2026-09-01T06:00:00.000000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-244-01",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-244-01.json",
+      "vulnerability_count": 4,
+      "vulnerabilities": [
+        {
+          "cve": "CVE-2026-9621",
+          "cwe_id": "CWE-190",
+          "cwe_name": "Integer Overflow or Wraparound",
+          "scores": [
+            {
+              "v3": 8.6,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+            }
+          ],
+          "notes": [
+            "A denial-of-service security issue exists within RSLinx Classic. The security issue stems from improper handling of a malformed packet. A crafted CIP packet can cause the RSLinx Classic service to crash, requiring a restart of the service to recover."
+          ]
+        },
+        {
+          "cve": "CVE-2026-9622",
+          "cwe_id": "CWE-191",
+          "cwe_name": "Integer Underflow (Wrap or Wraparound)",
+          "scores": [
+            {
+              "v3": 8.6,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+            }
+          ],
+          "notes": [
+            "A denial-of-service security issue exists within RSLinx Classic. A crafted CIP packet targeting the Forward Close service can cause the RSLinx Classic service to crash, requiring a restart of the service to recover."
+          ]
+        },
+        {
+          "cve": "CVE-2026-9624",
+          "cwe_id": "CWE-191",
+          "cwe_name": "Integer Underflow (Wrap or Wraparound)",
+          "scores": [
+            {
+              "v3": 7.5,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            }
+          ],
+          "notes": [
+            "A denial-of-service security issue exists within RSLinx Classic. A crafted CIP packet can cause the RSLinx Classic service to crash due to insufficient data length validation, requiring a  restart of the service to recover."
+          ]
+        },
+        {
+          "cve": "CVE-2026-9625",
+          "cwe_id": "CWE-120",
+          "cwe_name": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow')",
+          "scores": [
+            {
+              "v3": 7.5,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            }
+          ],
+          "notes": [
+            "A denial-of-service security issue exists within RSLinx Classic. A crafted CIP packet with an oversized embedded message request can cause the RSLinx Classic service to crash, requiring a restart of the service to recover."
+          ]
+        }
+      ]
+    },
+    {
+      "advisory_id": "ICSA-26-246-02",
+      "title": "IXON VPN Client",
+      "initial_release_date": "2026-08-05T06:00:00.000000Z",
+      "current_release_date": "2026-09-09T06:00:00.000000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-246-02",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-246-02.json",
+      "vulnerability_count": 1,
+      "vulnerabilities": [
+        {
+          "cve": "CVE-2026-75925",
+          "cwe_id": "CWE-93",
+          "cwe_name": "Improper Neutralization of CRLF Sequences ('CRLF Injection')",
+          "scores": [
+            {
+              "v3": 9.6,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+            }
+          ],
+          "notes": [
+            "Improper Neutralization of CRLF Sequences (CWE-93) in IXON VPN Client before version 1.4.7 allows an attacker to execute commands as root or SYSTEM. Configuration values accepted by the local service are written to a file later consumed by a privileged subprocess, without line-ending sequences being neutralised, which allows additional directives to be introduced into that file. The configuration interface accepts changes without authenticating or verifying the origin of the requester (CWE-306, contributing). The injected configuration persists on disk across restarts of the client and the operating system, and the VPN connection continues to function normally, so there is no behavioral change visible to the user.",
+            "SSVCv2/E:N/A:Y/2026-09-08T06:00:00.000000Z"
+          ]
+        }
+      ]
+    },
+    {
+      "advisory_id": "ICSA-26-272-02",
+      "title": "Toptech TMS7 and TopHAT",
+      "initial_release_date": "2026-09-29T06:00:00.000000Z",
+      "current_release_date": "2026-09-29T06:00:00.000000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-02",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-272-02.json",
+      "vulnerability_count": 10,
+      "vulnerabilities": [
+        {
+          "cve": "CVE-2026-71379",
+          "cwe_id": "CWE-552",
+          "cwe_name": "Files or Directories Accessible to External Parties",
+          "scores": [
+            {
+              "v3": 10.0,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+            }
+          ],
+          "notes": [
+            "The file export endpoint allows any unauthenticated attacker to export arbitrary database tables by sending a crafted POST request. ",
+            "SSVCv2/E:N/A:Y/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-70356",
+          "cwe_id": "CWE-434",
+          "cwe_name": "Unrestricted Upload of File with Dangerous Type",
+          "scores": [
+            {
+              "v3": 9.1,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H"
+            }
+          ],
+          "notes": [
+            "The TMS file upload endpoint fails to enforce server-side file type restrictions, allowing an attacker to upload and execute arbitrary PHP files on the web server.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-72510",
+          "cwe_id": "CWE-89",
+          "cwe_name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+          "scores": [
+            {
+              "v3": 9.0,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:H"
+            }
+          ],
+          "notes": [
+            "The \"supplier_no\" parameter used in the business allocation search feature is vulnerable to time-based blind SQL injection.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-63713",
+          "cwe_id": "CWE-89",
+          "cwe_name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+          "scores": [
+            {
+              "v3": 9.0,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:H"
+            }
+          ],
+          "notes": [
+            "The \"search\" parameter in the view audit logs feature within the utilities section is susceptible to a time-based blind SQL injection vulnerability.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-68954",
+          "cwe_id": "CWE-89",
+          "cwe_name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+          "scores": [
+            {
+              "v3": 9.0,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:H"
+            }
+          ],
+          "notes": [
+            "The \"pattern\" parameter used in search function in the home page of the TMS application is vulnerable to time-based blind SQL injection vulnerability.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-68068",
+          "cwe_id": "CWE-89",
+          "cwe_name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+          "scores": [
+            {
+              "v3": 9.0,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:H"
+            }
+          ],
+          "notes": [
+            "The \"screenID\" parameter in the electronic transaction queue viewer feature within the manual transactions section is susceptible to a time-based blind SQL injection vulnerability.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-72507",
+          "cwe_id": "CWE-89",
+          "cwe_name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+          "scores": [
+            {
+              "v3": 9.0,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:H"
+            }
+          ],
+          "notes": [
+            "The \"reportType\" parameter in the product summary report feature within the balancing reports section is susceptible to a time-based blind SQL injection vulnerability.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-71302",
+          "cwe_id": "CWE-384",
+          "cwe_name": "Session Fixation",
+          "scores": [
+            {
+              "v3": 7.1,
+              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L"
+            }
+          ],
+          "notes": [
+            "The application accepts user-supplied session identifiers and does not regenerate the session ID after authentication. This allows an attacker to predefine a session ID and reuse it after victim authentication, resulting in session takeover.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-69662",
+          "cwe_id": "CWE-95",
+          "cwe_name": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+          "scores": [
+            {
+              "v3": 3.7,
+              "vector": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N"
+            }
+          ],
+          "notes": [
+            "The application uses unsafe functions that allow execution of inline scripts and string evaluation functions.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-71189",
+          "cwe_id": "CWE-79",
+          "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+          "scores": [
+            {
+              "v3": 3.5,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N"
+            }
+          ],
+          "notes": [
+            "An attacker can construct a request that, if issued by another application user, will cause JavaScript code supplied by the attacker to execute within the user's browser in the context of that user's session with the application.",
+            "SSVCv2/E:N/A:N/2026-09-28T06:00:00.000000Z"
+          ]
+        }
+      ]
+    },
+    {
+      "advisory_id": "ICSA-26-272-06",
+      "title": "MikroTik RouterOS",
+      "initial_release_date": "2026-09-29T06:00:00.000000Z",
+      "current_release_date": "2026-09-30T06:00:00.000000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-272-06",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-272-06.json",
+      "vulnerability_count": 1,
+      "vulnerabilities": [
+        {
+          "cve": "CVE-2026-84411",
+          "cwe_id": "CWE-191",
+          "cwe_name": "Integer Underflow (Wrap or Wraparound)",
+          "scores": [
+            {
+              "v3": 9.8,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          ],
+          "notes": [
+            "The web management service in affected RouterOS versions contains an integer underflow in its HTTP request body handling that is reachable before authentication. This can be leveraged by an unauthenticated network attacker to achieve arbitrary code execution as root, or to cause a denial of service, using a single crafted request.",
+            "SSVCv2/E:N/A:Y/2026-09-24T06:00:00.000000Z"
+          ]
+        }
+      ]
+    },
+    {
+      "advisory_id": "ICSA-26-288-01",
+      "title": "Eclipse Foundation Eclipse Milo",
+      "initial_release_date": "2026-10-15T06:00:00.000000Z",
+      "current_release_date": "2026-10-15T06:00:00.000000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-01",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-288-01.json",
+      "vulnerability_count": 6,
+      "vulnerabilities": [
+        {
+          "cve": "CVE-2026-62927",
+          "cwe_id": "CWE-863",
+          "cwe_name": "Incorrect Authorization",
+          "scores": [
+            {
+              "v3": 7.5,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+            }
+          ],
+          "notes": [
+            "In Eclipse Milo versions 1.0.0 through 1.1.4, the Call service dispatches the original mixed batch to address-space handlers after calculating authorization, allowing an anonymous or otherwise low-privileged client to execute a denied method by batching it with an allowed method.",
+            "SSVCv2/E:P/A:Y/2026-10-14T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-63252",
+          "cwe_id": "CWE-401",
+          "cwe_name": "Missing Release of Memory after Effective Lifetime",
+          "scores": [
+            {
+              "v3": 7.5,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            }
+          ],
+          "notes": [
+            "In Eclipse Milo versions 0.6.0 through 1.1.4, UASC server transport handlers fail to release retained partial message chunks when a channel disconnects, allowing a remote unauthenticated client to exhaust pooled direct memory by repeatedly sending incomplete chunks and disconnecting, potentially terminating the server.",
+            "SSVCv2/E:P/A:Y/2026-10-14T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-58080",
+          "cwe_id": "CWE-862",
+          "cwe_name": "Missing Authorization",
+          "scores": [
+            {
+              "v3": 8.2,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N"
+            }
+          ],
+          "notes": [
+            "In Eclipse Milo versions 1.0.0 through 1.1.4, OpcUaServerConfig.copy() fails to preserve a configured RoleMapper. On servers that rely on role permissions and construct the running configuration through copy(), sessions receive no role IDs and the default access controller skips role-permission checks, allowing an anonymous client where anonymous sessions are permitted to read role-permission metadata, invoke protected methods, or delete protected nodes.",
+            "SSVCv2/E:P/A:Y/2026-10-14T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-63248",
+          "cwe_id": "CWE-862",
+          "cwe_name": "Missing Authorization",
+          "scores": [
+            {
+              "v3": 6.5,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+            }
+          ],
+          "notes": [
+            "In Eclipse Milo versions 0.6.0 through 1.1.4, OPC UA server diagnostics nodes do not enforce access authorization. An anonymous client can enable diagnostics over a None/None endpoint without a certificate; with a trusted client application certificate over SignAndEncrypt, it can read security diagnostics for other active sessions, exposing usernames, login history, authentication mechanisms, security modes and policies, and public client certificates.",
+            "SSVCv2/E:N/A:Y/2026-10-14T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-60007",
+          "cwe_id": "CWE-204",
+          "cwe_name": "Observable Response Discrepancy",
+          "scores": [
+            {
+              "v3": 7.4,
+              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+            }
+          ],
+          "notes": [
+            "In Eclipse Milo versions 0.6.0 through 1.1.4, username-token processing returns distinguishable errors for invalid RSA PKCS#1 v1.5 padding and other authentication failures, allowing an on-path attacker who captures a victim's Basic128Rsa15-encrypted username token to use repeated unauthenticated ActivateSession requests as a padding oracle, recover the victim's password, and authenticate with the recovered credentials.",
+            "SSVCv2/E:P/A:N/2026-10-14T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-61387",
+          "cwe_id": "CWE-772",
+          "cwe_name": "Missing Release of Resource after Effective Lifetime",
+          "scores": [
+            {
+              "v3": 5.3,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+            }
+          ],
+          "notes": [
+            "In Eclipse Milo versions 1.0.0 through 1.1.4, monitored-item quota accounting is not exception-safe: if item creation fails with an unchecked error, the server-global reservation is not restored. Deeply nested PubSub ExtensionObjects in a CreateMonitoredItems event filter can trigger a StackOverflowError during decoding, allowing an unauthenticated remote client to exhaust a finite global monitored-item quota and prevent all clients from creating new monitored items until restart. Existing monitored items and other server functions remain unaffected.",
+            "SSVCv2/E:N/A:Y/2026-10-14T06:00:00.000000Z"
+          ]
+        }
+      ]
+    },
+    {
+      "advisory_id": "ICSA-26-288-02",
+      "title": "Guangzhou Juan IoT Technology EseeCloud",
+      "initial_release_date": "2026-10-15T06:00:00.000000Z",
+      "current_release_date": "2026-10-15T06:00:00.000000Z",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-02",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-288-02.json",
+      "vulnerability_count": 3,
+      "vulnerabilities": [
+        {
+          "cve": "CVE-2026-107617",
+          "cwe_id": "CWE-798",
+          "cwe_name": "Use of Hard-coded Credentials",
+          "scores": [
+            {
+              "v3": 9.8,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          ],
+          "notes": [
+            "An attacker can use a hard-coded credential to log in to EseeCloud devices.",
+            "SSVCv2/E:N/A:Y/2026-10-14T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-97858",
+          "cwe_id": "CWE-915",
+          "cwe_name": "Improperly Controlled Modification of Dynamically-Determined Object Attributes",
+          "scores": [
+            {
+              "v3": 5.3,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+            }
+          ],
+          "notes": [
+            "An attacker can cause the server to unbind the target device from its current owner and rebind it to the requesting account, regardless of whether the device is currently bound to a different account, allowing an attacker to obtain the device's full serial ID.",
+            "SSVCv2/E:N/A:Y/2026-10-14T06:00:00.000000Z"
+          ]
+        },
+        {
+          "cve": "CVE-2026-105664",
+          "cwe_id": "CWE-204",
+          "cwe_name": "Observable Response Discrepancy",
+          "scores": [
+            {
+              "v3": 5.3,
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+            }
+          ],
+          "notes": [
+            "The endpoint exposes an observable response discrepancy when processing ID values. A request submitted with a nonexistent ID returns a distinct error response code from one submitted with a valid, registered ID, allowing an attacker holding a valid access token - but without further authentication or authorization - to distinguish valid ID values from the full 10-digit numeric search space. Combined with the absence of meaningful rate limiting on this endpoint, this discrepancy constitutes an enumeration oracle, enabling an attacker to discover registered devices at scale.",
+            "SSVCv2/E:N/A:Y/2026-10-14T06:00:00.000000Z"
+          ]
+        }
+      ]
+    }
+  ],
+  "new_prospective_cases": [],
+  "errors": []
+}

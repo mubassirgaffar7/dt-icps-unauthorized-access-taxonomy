@@ -1,0 +1,546 @@
+{
+  "run_timestamp_utc": "2026-11-30T03:33:19.088262+00:00",
+  "total_queried": 31,
+  "results": [
+    {
+      "doi": "10.1007/978-3-030-00024-0_11",
+      "status": "OK",
+      "title": "Secure Interconnection of IT-OT Networks in Industry 4.0",
+      "authors": [
+        "Alcaraz, Cristina"
+      ],
+      "year": 2019,
+      "container": "Advanced Sciences and Technologies for Security Applications",
+      "volume": "",
+      "issue": "",
+      "page": "201-217"
+    },
+    {
+      "doi": "10.1016/j.procir.2023.09.225",
+      "status": "OK",
+      "title": "Digital Twins in Industry 4.0 \u2013 Opportunities and challenges related to Cyber Security",
+      "authors": [
+        "de Azambuja, Antonio Jo\u00e3o Gon\u00e7alves",
+        "Giese, Tim",
+        "Sch\u00fctzer, Klaus",
+        "Anderl, Reiner",
+        "Schleich, Benjamin",
+        "Almeida, Vilson Rosa"
+      ],
+      "year": 2024,
+      "container": "Procedia CIRP",
+      "volume": "121",
+      "issue": "",
+      "page": "25-30"
+    },
+    {
+      "doi": "10.1109/iThings-GreenCom-CPSCom-SmartData-Cybermatics55523.2022.00112",
+      "status": "OK",
+      "title": "A Taxonomy of Security and Defense Mechanisms in Digital Twins-based Cyber-Physical Systems",
+      "authors": [
+        "Hussaini, Adamu",
+        "Qian, Cheng",
+        "Liao, Weixian",
+        "Yu, Wei"
+      ],
+      "year": 2022,
+      "container": "2022 IEEE International Conferences on Internet of Things (iThings) and IEEE Green Computing &amp; Communications (GreenCom) and IEEE Cyber, Physical &amp; Social Computing (CPSCom) and IEEE Smart Data (SmartData) and IEEE Congress on Cybermatics (Cybermatics)",
+      "volume": "",
+      "issue": "",
+      "page": "597-604"
+    },
+    {
+      "doi": "10.1109/IDCIOT64235.2025.10914781",
+      "status": "OK",
+      "title": "Securing Digital Twins: Lightweight Protocol Vulnerabilities and Mitigation Strategies",
+      "authors": [
+        "Kallapudi, Vishal",
+        "Praneel, A.S. Venkata",
+        "Sindhu, Pusarla",
+        "Amiripalli, Shanmuk Srinivas"
+      ],
+      "year": 2025,
+      "container": "2025 3rd International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT)",
+      "volume": "",
+      "issue": "",
+      "page": "427-434"
+    },
+    {
+      "doi": "10.1109/ISCTURKEY53027.2021.9654360",
+      "status": "OK",
+      "title": "Digital Twin Security Threats and Countermeasures: An Introduction",
+      "authors": [
+        "Karaarslan, Enis",
+        "Babiker, Mohammed"
+      ],
+      "year": 2021,
+      "container": "2021 International Conference on Information Security and Cryptology (ISCTURKEY)",
+      "volume": "",
+      "issue": "",
+      "page": "7-11"
+    },
+    {
+      "doi": "10.1109/ACCESS.2025.3563621",
+      "status": "OK",
+      "title": "A Comprehensive Survey on Digital Twin: Focusing on Security Threats and Requirements",
+      "authors": [
+        "Mun, Hyeran",
+        "Han, Kyusuk",
+        "Damiani, Ernesto",
+        "Yeun, Hyun Ku",
+        "Kim, Tae-Yeon",
+        "Martino, Luigi",
+        "Yeun, Chan Yeob"
+      ],
+      "year": 2025,
+      "container": "IEEE Access",
+      "volume": "13",
+      "issue": "",
+      "page": "73362-73390"
+    },
+    {
+      "doi": "10.1109/NOMS47738.2020.9110256",
+      "status": "OK",
+      "title": "Uncovering Vulnerable Industrial Control Systems from the Internet Core",
+      "authors": [
+        "Nawrocki, Marcin",
+        "Schmidt, Thomas C.",
+        "Wahlisch, Matthias"
+      ],
+      "year": 2020,
+      "container": "NOMS 2020 - 2020 IEEE/IFIP Network Operations and Management Symposium",
+      "volume": "",
+      "issue": "",
+      "page": "1-9"
+    },
+    {
+      "doi": "10.1016/j.icte.2024.05.007",
+      "status": "OK",
+      "title": "Explainable AI for cybersecurity automation, intelligence and trustworthiness in digital twin: Methods, taxonomy, challenges and prospects",
+      "authors": [
+        "Sarker, Iqbal H.",
+        "Janicke, Helge",
+        "Mohsin, Ahmad",
+        "Gill, Asif",
+        "Maglaras, Leandros"
+      ],
+      "year": 2024,
+      "container": "ICT Express",
+      "volume": "10",
+      "issue": "4",
+      "page": "935-958"
+    },
+    {
+      "doi": "10.1109/ACCESS.2023.3257171",
+      "status": "OK",
+      "title": "Security Analysis of a Digital Twin Framework Using Probabilistic Model Checking",
+      "authors": [
+        "Shaikh, Eman",
+        "Al-Ali, A. R.",
+        "Muhammad, Shahabuddin",
+        "Mohammad, Nazeeruddin",
+        "Aloul, F."
+      ],
+      "year": 2023,
+      "container": "IEEE Access",
+      "volume": "11",
+      "issue": "",
+      "page": "26358-26374"
+    },
+    {
+      "doi": "10.1109/TPS-ISA56441.2022.00011",
+      "status": "OK",
+      "title": "Privacy and Security Issues for Human Digital Twins",
+      "authors": [
+        "Sirigu, Giorgia",
+        "Carminati, Barbara",
+        "Ferrari, Elena"
+      ],
+      "year": 2022,
+      "container": "2022 IEEE 4th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)",
+      "volume": "",
+      "issue": "",
+      "page": "1-9"
+    },
+    {
+      "doi": "10.1109/ICS51289.2020.00093",
+      "status": "OK",
+      "title": "The Risk of Industrial Control System Programmable Logic Controller Default Configurations",
+      "authors": [
+        "Su, Kuan-Ming",
+        "Liu, I-Hsien",
+        "Li, Jung-Shian"
+      ],
+      "year": 2020,
+      "container": "2020 International Computer Symposium (ICS)",
+      "volume": "",
+      "issue": "",
+      "page": "443-447"
+    },
+    {
+      "doi": "10.1109/COMST.2022.3171465",
+      "status": "OK",
+      "title": "Digital Twin: A Comprehensive Survey of Security Threats",
+      "authors": [
+        "Alcaraz, Cristina",
+        "Lopez, Javier"
+      ],
+      "year": 2022,
+      "container": "IEEE Communications Surveys &amp; Tutorials",
+      "volume": "24",
+      "issue": "3",
+      "page": "1475-1503"
+    },
+    {
+      "doi": "10.1007/978-3-030-25312-7_14",
+      "status": "OK",
+      "title": "Digital Twins for Cyber-Physical Systems Security: State of the Art and Outlook",
+      "authors": [
+        "Eckhart, Matthias",
+        "Ekelhart, Andreas"
+      ],
+      "year": 2019,
+      "container": "Security and Quality in Cyber-Physical Systems Engineering",
+      "volume": "",
+      "issue": "",
+      "page": "383-412"
+    },
+    {
+      "doi": "10.1109/MSEC.2023.3271225",
+      "status": "OK",
+      "title": "Security-Enhancing Digital Twins: Characteristics, Indicators, and Future Perspectives",
+      "authors": [
+        "Eckhart, Matthias",
+        "Ekelhart, Andreas",
+        "Allison, David",
+        "Almgren, Magnus",
+        "Ceesay-Seitz, Katharina",
+        "Janicke, Helge",
+        "Nadjm-Tehrani, Simin",
+        "Rashid, Awais",
+        "Yampolskiy, Mark"
+      ],
+      "year": 2023,
+      "container": "IEEE Security &amp; Privacy",
+      "volume": "21",
+      "issue": "6",
+      "page": "64-75"
+    },
+    {
+      "doi": "10.1145/3746279",
+      "status": "OK",
+      "title": "Digital Twins in Security Operations: State of the Art and Future Perspectives",
+      "authors": [
+        "Empl, Philip",
+        "Koch, David",
+        "Dietz, Marietheres",
+        "Pernul, G\u00fcnther"
+      ],
+      "year": 2026,
+      "container": "ACM Computing Surveys",
+      "volume": "58",
+      "issue": "1",
+      "page": "1-38"
+    },
+    {
+      "doi": "10.1007/978-3-030-93479-8_4",
+      "status": "OK",
+      "title": "Digital Twin for\u00a0Cybersecurity: Towards Enhancing Cyber Resilience",
+      "authors": [
+        "Faleiro, Rajiv",
+        "Pan, Lei",
+        "Pokhrel, Shiva Raj",
+        "Doss, Robin"
+      ],
+      "year": 2022,
+      "container": "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+      "volume": "",
+      "issue": "",
+      "page": "57-76"
+    },
+    {
+      "doi": "10.1109/TII.2019.2938885",
+      "status": "OK",
+      "title": "A Digital Twin Based Industrial Automation and Control System Security Architecture",
+      "authors": [
+        "Gehrmann, Christian",
+        "Gunnarsson, Martin"
+      ],
+      "year": 2020,
+      "container": "IEEE Transactions on Industrial Informatics",
+      "volume": "16",
+      "issue": "1",
+      "page": "669-680"
+    },
+    {
+      "doi": "10.1080/27525783.2026.2679856",
+      "status": "OK",
+      "title": "From attack surface to security asset: a systematic review of Dual-Role Digital Twins in cyber-physical security (2019\u20132025)",
+      "authors": [
+        "Habeeb, Nada Jasim",
+        "Weli, Shireen Talib",
+        "Almaliki, Alaa Jabbar Qasim"
+      ],
+      "year": 2026,
+      "container": "Digital Twin",
+      "volume": "",
+      "issue": "",
+      "page": ""
+    },
+    {
+      "doi": "10.1016/j.sysarc.2024.103120",
+      "status": "OK",
+      "title": "A comprehensive survey of digital twins: Applications, technologies and security challenges",
+      "authors": [
+        "Jeremiah, Sekione Reward",
+        "El Azzaoui, Abir",
+        "Xiong, Neal N.",
+        "Park, Jong Hyuk"
+      ],
+      "year": 2024,
+      "container": "Journal of Systems Architecture",
+      "volume": "151",
+      "issue": "",
+      "page": "103120"
+    },
+    {
+      "doi": "10.3390/info17030286",
+      "status": "OK",
+      "title": "Cybersecurity Digital Twins for Industrial Systems: From Literature Synthesis to Framework Design",
+      "authors": [
+        "Kampourakis, Konstantinos E.",
+        "Gkioulos, Vasileios",
+        "Katsikas, Sokratis"
+      ],
+      "year": 2026,
+      "container": "Information",
+      "volume": "17",
+      "issue": "3",
+      "page": "286"
+    },
+    {
+      "doi": "10.1002/smr.2494",
+      "status": "OK",
+      "title": "Enhancing and securing cyber\u2010physical systems and Industry 4.0 through digital twins: A critical review",
+      "authors": [
+        "Lampropoulos, Georgios",
+        "Siakas, Kerstin"
+      ],
+      "year": 2023,
+      "container": "Journal of Software: Evolution and Process",
+      "volume": "35",
+      "issue": "7",
+      "page": ""
+    },
+    {
+      "doi": "10.1016/j.compind.2023.103961",
+      "status": "OK",
+      "title": "ENIGMA: An explainable digital twin security solution for cyber\u2013physical systems",
+      "authors": [
+        "Suhail, Sabah",
+        "Iqbal, Mubashar",
+        "Hussain, Rasheed",
+        "Jurdak, Raja"
+      ],
+      "year": 2023,
+      "container": "Computers in Industry",
+      "volume": "151",
+      "issue": "",
+      "page": "103961"
+    },
+    {
+      "doi": "10.1109/percomworkshops53856.2022.9767492",
+      "status": "OK",
+      "title": "Digital Twin-based Intrusion Detection for Industrial Control Systems",
+      "authors": [
+        "Varghese, Seba Anna",
+        "Dehlaghi Ghadim, Alireza",
+        "Balador, Ali",
+        "Alimadadi, Zahra",
+        "Papadimitratos, Panos"
+      ],
+      "year": 2022,
+      "container": "2022 IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)",
+      "volume": "",
+      "issue": "",
+      "page": "611-617"
+    },
+    {
+      "doi": "10.1109/JIOT.2023.3263909",
+      "status": "OK",
+      "title": "A Survey on Digital Twins: Architecture, Enabling Technologies, Security and Privacy, and Future Prospects",
+      "authors": [
+        "Wang, Yuntao",
+        "Su, Zhou",
+        "Guo, Shaolong",
+        "Dai, Minghui",
+        "Luan, Tom H.",
+        "Liu, Yiliang"
+      ],
+      "year": 2023,
+      "container": "IEEE Internet of Things Journal",
+      "volume": "10",
+      "issue": "17",
+      "page": "14965-14987"
+    },
+    {
+      "doi": "10.1177/001316446002000104",
+      "status": "OK",
+      "title": "A Coefficient of Agreement for Nominal Scales",
+      "authors": [
+        "Cohen, Jacob"
+      ],
+      "year": 1960,
+      "container": "Educational and Psychological Measurement",
+      "volume": "20",
+      "issue": "1",
+      "page": "37-46"
+    },
+    {
+      "doi": "10.2514/6.2012-1818",
+      "status": "OK",
+      "title": "The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles",
+      "authors": [
+        "Glaessgen, Edward",
+        "Stargel, David"
+      ],
+      "year": 2012,
+      "container": "53rd AIAA/ASME/ASCE/AHS/ASC Structures, Structural Dynamics and Materials Conference&amp;lt;BR&amp;gt;20th AIAA/ASME/AHS Adaptive Structures Conference&amp;lt;BR&amp;gt;14th AIAA",
+      "volume": "",
+      "issue": "",
+      "page": ""
+    },
+    {
+      "doi": "10.1007/978-3-319-38756-7_4",
+      "status": "OK",
+      "title": "Digital Twin: Mitigating Unpredictable, Undesirable Emergent Behavior in Complex Systems",
+      "authors": [
+        "Grieves, Michael",
+        "Vickers, John"
+      ],
+      "year": 2017,
+      "container": "Transdisciplinary Perspectives on Complex Systems",
+      "volume": "",
+      "issue": "",
+      "page": "85-113"
+    },
+    {
+      "doi": "10.1016/j.ifacol.2018.08.474",
+      "status": "OK",
+      "title": "Digital Twin in manufacturing: A categorical literature review and classification",
+      "authors": [
+        "Kritzinger, Werner",
+        "Karner, Matthias",
+        "Traar, Georg",
+        "Henjes, Jan",
+        "Sihn, Wilfried"
+      ],
+      "year": 2018,
+      "container": "IFAC-PapersOnLine",
+      "volume": "51",
+      "issue": "11",
+      "page": "1016-1022"
+    },
+    {
+      "doi": "10.1136/bmj.n71",
+      "status": "OK",
+      "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+      "authors": [
+        "Page, Matthew J",
+        "McKenzie, Joanne E",
+        "Bossuyt, Patrick M",
+        "Boutron, Isabelle",
+        "Hoffmann, Tammy C",
+        "Mulrow, Cynthia D",
+        "Shamseer, Larissa",
+        "Tetzlaff, Jennifer M",
+        "Akl, Elie A",
+        "Brennan, Sue E",
+        "Chou, Roger",
+        "Glanville, Julie",
+        "Grimshaw, Jeremy M",
+        "Hr\u00f3bjartsson, Asbj\u00f8rn",
+        "Lalu, Manoj M",
+        "Li, Tianjing",
+        "Loder, Elizabeth W",
+        "Mayo-Wilson, Evan",
+        "McDonald, Steve",
+        "McGuinness, Luke A",
+        "Stewart, Lesley A",
+        "Thomas, James",
+        "Tricco, Andrea C",
+        "Welch, Vivian A",
+        "Whiting, Penny",
+        "Moher, David"
+      ],
+      "year": 2021,
+      "container": "BMJ",
+      "volume": "",
+      "issue": "",
+      "page": "n71"
+    },
+    {
+      "doi": "10.6028/NIST.SP.800-82r3",
+      "status": "OK",
+      "title": "Guide to Operational Technology (OT) security",
+      "authors": [
+        "Stouffer, Keith",
+        "Pease, Michael",
+        "Tang, CheeYee",
+        "Zimmerman, Timothy",
+        "Pillitteri, Victoria",
+        "Lightman, Suzanne",
+        "Hahn, Adam",
+        "Saravia, Stephanie",
+        "Sherule, Aslam",
+        "Thompson, Michael"
+      ],
+      "year": 2023,
+      "container": "",
+      "volume": "",
+      "issue": "",
+      "page": ""
+    },
+    {
+      "doi": "10.7326/M18-0850",
+      "status": "OK",
+      "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+      "authors": [
+        "Tricco, Andrea C.",
+        "Lillie, Erin",
+        "Zarin, Wasifa",
+        "O'Brien, Kelly K.",
+        "Colquhoun, Heather",
+        "Levac, Danielle",
+        "Moher, David",
+        "Peters, Micah D.J.",
+        "Horsley, Tanya",
+        "Weeks, Laura",
+        "Hempel, Susanne",
+        "Akl, Elie A.",
+        "Chang, Christine",
+        "McGowan, Jessie",
+        "Stewart, Lesley",
+        "Hartling, Lisa",
+        "Aldcroft, Adrian",
+        "Wilson, Michael G.",
+        "Garritty, Chantelle",
+        "Lewin, Simon",
+        "Godfrey, Christina M.",
+        "Macdonald, Marilyn T.",
+        "Langlois, Etienne V.",
+        "Soares-Weiser, Karla",
+        "Moriarty, Jo",
+        "Clifford, Tammy",
+        "Tun\u00e7alp, \u00d6zge",
+        "Straus, Sharon E."
+      ],
+      "year": 2018,
+      "container": "Annals of Internal Medicine",
+      "volume": "169",
+      "issue": "7",
+      "page": "467-473"
+    }
+  ],
+  "errors": []
+}

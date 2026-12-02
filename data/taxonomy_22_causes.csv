@@ -1,0 +1,23 @@
+Cause_ID,Cause,Tier,Scope,Presentation_Group,Original_Layer_Label,Evidence_Support,Primary_Source_DOI
+1,No authentication enforced — system/protocol permits anonymous access,S,General,Identity/Access,Identity/Access,"Multi-source (4 papers: P17, P22, Rel. 6, Rel. 26)",https://doi.org/10.1109/IDCIOT64235.2025.10914781
+2,"Default or hardcoded credentials never rotated on OT devices (PLCs, HMIs)",S,ICPS,Identity/Access,Identity/Access,"Single peer-reviewed source (Su et al., 2020; post-hoc)",https://doi.org/10.1109/ICS51289.2020.00093
+3,Physical tampering or node capture,S,General,Physical/Device,Physical,"Multi-source (2 papers: P2, Rel. 41)",https://doi.org/10.1109/ACCESS.2023.3257171
+4,Unencrypted channels enabling eavesdropping/MITM,S,General,Network,Network,"Multi-source (5 papers: P2, P6, P17, P22, Rel. 41)",https://doi.org/10.1109/ACCESS.2025.3563621
+5,Absence of IT-OT network segmentation permitting direct unauthorized command access,S,ICPS,Network,Network/Topology,"Single source, conceptual (Alcaraz, 2019; post-hoc)",https://doi.org/10.1007/978-3-030-00024-0_11
+6,Direct internet exposure of ICS/DT endpoints,S,ICPS,Network,Network/Exposure,"Single source, empirical (Nawrocki et al., 2020; post-hoc)",https://doi.org/10.1109/NOMS47738.2020.9110256
+7,Weak or reused passwords,A,General,Identity/Access,Identity/Access,Single-source (P2),https://doi.org/10.1109/ACCESS.2023.3257171
+8,"Identity spoofing/impersonation of field devices (RFID, smart meters, Sybil)",A,ICPS,Physical/Device,Physical,Single-source (Rel. 41),https://doi.org/10.1109/iThings-GreenCom-CPSCom-SmartData-Cybermatics55523.2022.00112
+9,Industrial protocols omitting native authentication by design,A,ICPS,Network,Network/Protocol,Single peer-reviewed source (P22); arXiv preprint secondary only,https://doi.org/10.1109/IDCIOT64235.2025.10914781
+10,Social engineering/phishing manipulating a legitimate user into granting access,A,General,Human/Governance,Human/Insider,Single-source (Rel. 26),https://doi.org/10.1016/j.icte.2024.05.007
+11,IoT/IIoT device resource constraints preventing security controls,A,ICPS,Physical/Device,Root-cause/Enabler,"Multi-source (2 papers: P17, Rel. 6)",https://doi.org/10.1016/j.procir.2023.09.225
+12,SQL injection into the DT database,B,General,Software/DT,Software/DT Layer,"Single-source (threat-modeling paper, P2)",https://doi.org/10.1109/ACCESS.2023.3257171
+13,Unauthorized replication/cloning of storage or virtual representations,B,ICPS,Software/DT,Software/DT Layer,"Single-source (survey-derived, P6)",https://doi.org/10.1109/ACCESS.2025.3563621
+14,Insider misuse of legitimate access privileges,B,General,Human/Governance,Human/Insider,"Multi-source (3 papers: P15, Rel. 6, Rel. 26)",https://doi.org/10.1109/ISCTURKEY53027.2021.9654360
+15,Absence of standardized DT security frameworks and best practices,B,ICPS,Human/Governance,Governance,Single-source (Rel. 6),https://doi.org/10.1016/j.procir.2023.09.225
+16,Misconfigured broker/topic-level access-control lists,B,ICPS,Identity/Access,Authorization,Single-source (P22),https://doi.org/10.1109/IDCIOT64235.2025.10914781
+17,Poor cryptographic key/certificate lifecycle management,B,General,Identity/Access,Identity/Access,Single-source (P22),https://doi.org/10.1109/IDCIOT64235.2025.10914781
+18,Privilege escalation via shared hypervisor memory,C,General,Software/DT,Software/DT Layer,"Single-source (survey-derived, P6)",https://doi.org/10.1109/ACCESS.2025.3563621
+19,DT blueprint exposure enabling deeper backend attacks,C,ICPS,Software/DT,Software/DT Layer,Single-source (P15),https://doi.org/10.1109/ISCTURKEY53027.2021.9654360
+20,Vulnerabilities in UI design and implementation exposing unintended access paths,C,General,Software/DT,Application Layer,Single-source (Rel. 26),https://doi.org/10.1016/j.icte.2024.05.007
+21,Skills gap and low security awareness among engineers and stakeholders,C,General,Human/Governance,Human/Governance,Single-source (Rel. 6),https://doi.org/10.1016/j.procir.2023.09.225
+22,Insecure integration of digital twins with legacy systems during deployment,C,ICPS,Software/DT,Integration,Single-source (Rel. 6),https://doi.org/10.1016/j.procir.2023.09.225

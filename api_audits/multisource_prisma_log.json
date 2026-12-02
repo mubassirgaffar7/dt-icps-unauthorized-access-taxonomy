@@ -1,0 +1,22 @@
+{
+  "run_timestamp_utc": "2026-11-30T03:36:41.497754+00:00",
+  "date_range": "2019-2026",
+  "title_abstract_query": "(\"digital twin\" OR \"cyber-physical twin\") AND (\"unauthorized access\" OR \"access control\" OR authentication OR credential OR intrusion OR \"privilege escalation\" OR \"insider threat\") AND (ICS OR SCADA OR \"industrial control\" OR \"cyber-physical\" OR \"operational technology\" OR IIoT)",
+  "databases": {
+    "OpenAlex_TitleAbstract": {
+      "total_hits": 317,
+      "exported": 100
+    },
+    "Crossref": {
+      "total_hits": 2021492,
+      "exported": 50
+    },
+    "arXiv": {
+      "total_hits": 7,
+      "exported": 7
+    }
+  },
+  "total_exported_raw": 157,
+  "duplicates_removed": 8,
+  "unique_records_for_screening": 149
+}
